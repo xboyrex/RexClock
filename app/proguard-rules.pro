@@ -1,0 +1,2 @@
+-keep class com.mayankdroid.rexclock.** { *; }
+-dontwarn android.app.AlarmManager

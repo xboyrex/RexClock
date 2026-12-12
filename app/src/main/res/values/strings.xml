@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RexClock</string>
+    <string name="app_tagline">AMOLED Clock &amp; Wallpaper Studio</string>
+    <string name="preview_desc">Full Wallpaper Clock Preview</string>
+    <string name="widget_rex_live">&#8203;</string>
+
+    <string name="btn_pin_widget">Add Live Widget</string>
+    <string name="btn_sync_live_widget">Live Sync Active</string>
+    <string name="btn_set_wallpaper">Set Wallpaper</string>
+    <string name="btn_pick_wallpaper">Gallery Photo</string>
+    <string name="btn_cycle_bg">Built-in BG</string>
+    <string name="btn_save_png">Save PNG</string>
+    <string name="btn_lockscreen_aod">AOD Mode</string>
+    <string name="btn_reset">Reset Defaults</string>
+    <string name="btn_custom_hex">Hex</string>
+    <string name="btn_fix_realtime">Enable Exact-Time Updates</string>
+
+    <string name="tab_color">Color</string>
+    <string name="tab_layout">Layout</string>
+    <string name="tab_effects">Effects</string>
+    <string name="tab_pro">Studio</string>
+
+    <string name="label_alignment">Alignment</string>
+    <string name="align_left">Left</string>
+    <string name="align_center">Center</string>
+    <string name="align_right">Right</string>
+    <string name="label_scale">Clock Size</string>
+    <string name="label_y_offset">Wallpaper Vertical Position</string>
+    <string name="label_opacity">Clock Opacity</string>
+    <string name="label_dimmer">Wallpaper Dimmer</string>
+    <string name="label_tap_action">Widget Tap Action</string>
+
+    <string name="toggle_24h">24-Hour Format</string>
+    <string name="toggle_show_date">Show Date</string>
+    <string name="toggle_show_battery">Show Battery Level</string>
+    <string name="toggle_shadow">Wallpaper Drop Shadow</string>
+    <string name="toggle_glass_card">Frosted AMOLED Card</string>
+    <string name="toggle_doodle_ink">Dark Ink (Light Wallpaper)</string>
+
+    <string name="about_title">RexClock v5.0.0 • Studio Edition</string>
+    <string name="about_subtitle">Built by Mayank Droid (@xboyrex) • Zero Ads • 100% Offline</string>
+    <string name="link_instagram">Instagram</string>
+    <string name="link_github">GitHub</string>
+    <string name="link_telegram">Telegram</string>
+</resources>

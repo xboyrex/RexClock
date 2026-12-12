@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amoled_bg">#000000</color>
+    <color name="card_bg">#141417</color>
+    <color name="card_elevated">#1D1D22</color>
+    <color name="card_stroke">#292930</color>
+    <color name="accent_red">#ED4956</color>
+    <color name="accent_red_dim">#2BED4956</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9EA8</color>
+    <color name="switch_track_off">#2C2C34</color>
+    <color name="switch_thumb_off">#8A8A96</color>
+</resources>
